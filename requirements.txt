@@ -1,0 +1,14 @@
+# Core
+requests>=2.31
+python-dotenv>=1.0
+loguru>=0.7
+flask>=3.0
+
+# Kalshi API
+pykalshi>=0.2
+
+# AIGEFS 62-member hybrid ensemble (USE_AIGEFS=true)
+# NOMADS HTTP — no AWS account needed, just cfgrib to parse GRIB2
+cfgrib>=0.9
+eccodes>=2.3
+numpy>=1.26
